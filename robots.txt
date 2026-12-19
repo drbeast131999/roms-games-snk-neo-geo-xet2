@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/roms-games-snk-neo-geo-xet2/sitemap.xml
